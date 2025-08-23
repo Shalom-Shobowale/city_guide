@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const City = require("../models/city");
+const City = require("../models/City");
 
 // GET all cities from MongoDB
 router.get("/", async (req, res) => {

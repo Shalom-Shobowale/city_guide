@@ -1,7 +1,7 @@
 const jwt = require("jsonwebtoken");
 const User = require("../models/User");
 
-const authMiddleware = async (req, res, next) => {
+const protect = async (req, res, next) => {
   let token;
   if (req.headers.authorization && req.headers.authorization.startsWith("Bearer")) {
     try {
@@ -17,4 +17,4 @@ const authMiddleware = async (req, res, next) => {
   return res.status(401).json({ message: "No token, authorization denied" });
 };
 
-module.exports = authMiddleware;
+module.exports = { protect }; // ✅ export as object with named key

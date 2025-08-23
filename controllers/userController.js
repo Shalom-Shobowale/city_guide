@@ -1,5 +1,5 @@
 const User = require("../models/User");
-const Favorite = require("../models/Favorite");
+const Favorite = require("../models/favourite");
 
 // ✅ Get profile with favorites count
 const getProfile = async (req, res) => {

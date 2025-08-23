@@ -1,5 +1,5 @@
 const mongoose = require("mongoose");
-const City = require("./models/city");
+const City = require("./models/City");
 const Attraction = require("./models/Attraction");
 require("dotenv").config();
 
